@@ -1,0 +1,31 @@
+{
+  "name": "Crypto Earning",
+  "subtitle": "Crypto Wallet & DeFi",
+  "apps": [
+    {
+      "name": "Crypto Earning: Staking & DeFi",
+      "bundleIdentifier": "com.gemwallet.ios.quy",
+      "marketplaceID": "6836742699",
+      "developerName": "Leu Duc Quy",
+      "subtitle": "Track Rewards & Crypto Yield",
+      "localizedDescription": "Manage crypto assets, track staking rewards and explore decentralized finance opportunities.",
+      "iconURL": "https://leuducquy.github.io/crypto-earning-altstore/icon.png",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "8",
+          "date": "2026-12-06",
+          "localizedDescription": "Initial release on AltStore PAL.",
+          "downloadURL": "https://leuducquy.github.io/crypto-earning-altstore/manifest.json",
+          "size": 34369862,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
