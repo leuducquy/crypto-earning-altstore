@@ -23,8 +23,10 @@
       ],
       "appPermissions": {
         "entitlements": [
-          "com.apple.security.application-groups",
-          "keychain-access-groups"
+          "beta-reports-active",
+          "get-task-allow",
+          "keychain-access-groups",
+          "com.apple.security.application-groups"
         ],
         "privacy": {
           "NSCameraUsageDescription": "Gem Wallet needs access to your Camera to scan QR Codes.",
