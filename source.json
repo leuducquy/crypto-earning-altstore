@@ -22,8 +22,15 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Gem Wallet needs access to your Camera to scan QR Codes.",
+          "NSFaceIDUsageDescription": "Enabling Face ID helps Gem Wallet keep your assets secure.",
+          "NSPhotoLibraryAddUsageDescription": "This app requires access to your photo library to save NFTs."
+        }
       }
     }
   ],
